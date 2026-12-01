@@ -93,6 +93,7 @@ noButton.addEventListener("click",()=>{
     questionTitle.textContent="Don't leave me please 🥺...";
     avatarStage.classList.add("sad");
     document.getElementById("girl-mood").textContent="🥺";
+    document.getElementById("girl-person").classList.add("mood-sad");
     questionHint.textContent="Look at my tiny sad face… 🥹";
     burst(9);
   } else {
@@ -100,7 +101,9 @@ noButton.addEventListener("click",()=>{
     questionHint.textContent="Hehe… only one button left for you! 💗";
     noButton.classList.add("hidden");
     avatarStage.classList.remove("sad");
-    document.getElementById("girl-mood").textContent="♡";
+    document.getElementById("girl-mood").textContent="😤";
+    document.getElementById("girl-person").classList.remove("mood-sad");
+    document.getElementById("girl-person").classList.add("mood-determined");
     burst(15);
   }
 });
@@ -115,6 +118,7 @@ document.getElementById("replay-btn").addEventListener("click",()=>{
   noButton.classList.remove("hidden");
   avatarStage.classList.remove("hidden","sad");
   document.getElementById("girl-mood").textContent="♡";
+  document.getElementById("girl-person").classList.remove("mood-sad","mood-determined");
   questionHint.classList.remove("hidden");
   questionHint.textContent="Choose carefully… hehe 🙈";
   finalReveal.classList.add("hidden");
