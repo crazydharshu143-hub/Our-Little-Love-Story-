@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffeaf2">
+  <meta name="description" content="A tiny dreamy surprise made with love.">
+  <title>Our Little Love Story 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true" id="ambient"></div>
+  <div class="sparkle-layer" aria-hidden="true" id="sparkles"></div>
+
+  <main class="app-shell">
+    <div class="top-note"><span>♡</span> a little surprise made just for you <span>♡</span></div>
+
+    <section class="page active" id="page-1" aria-labelledby="welcome-title">
+      <div class="doodle doodle-one">♡</div><div class="doodle doodle-two">✦</div>
+      <div class="welcome-content">
+        <div class="title-wrap">
+          <span class="tiny-heart">♥</span>
+          <h1 id="welcome-title">Oiii Mama🫣</h1>
+          <span class="tiny-heart heart-two">♥</span>
+        </div>
+        <div class="teddy-orbit">
+          <span class="orbit-heart oh1">♥</span><span class="orbit-heart oh2">♡</span>
+          <span class="orbit-heart oh3">♥</span>
+          <div class="teddy-bubble">
+            <svg class="teddy" viewBox="0 0 180 180" role="img" aria-label="Cute teddy bear holding a heart">
+              <circle cx="48" cy="48" r="25" fill="#b87965"/><circle cx="132" cy="48" r="25" fill="#b87965"/>
+              <circle cx="48" cy="48" r="13" fill="#f2c5b5"/><circle cx="132" cy="48" r="13" fill="#f2c5b5"/>
+              <ellipse cx="90" cy="102" rx="62" ry="64" fill="#c88e77"/>
+              <ellipse cx="90" cy="119" rx="34" ry="31" fill="#f4d6c8"/>
+              <circle cx="68" cy="87" r="5" fill="#503a38"/><circle cx="112" cy="87" r="5" fill="#503a38"/>
+              <ellipse cx="90" cy="104" rx="9" ry="7" fill="#6b4541"/>
+              <path d="M82 113 Q90 122 98 113" fill="none" stroke="#80504a" stroke-width="3" stroke-linecap="round"/>
+              <ellipse cx="42" cy="126" rx="20" ry="29" fill="#c88e77" transform="rotate(25 42 126)"/>
+              <ellipse cx="138" cy="126" rx="20" ry="29" fill="#c88e77" transform="rotate(-25 138 126)"/>
+              <path d="M90 151 C77 139 57 127 66 113 C73 102 86 108 90 117 C97 105 112 103 119 115 C127 130 103 144 90 151Z" fill="#f451a2"/>
+              <circle cx="61" cy="99" r="8" fill="#e99a96" opacity=".65"/><circle cx="119" cy="99" r="8" fill="#e99a96" opacity=".65"/>
+            </svg>
+          </div>
+        </div>
+        <p class="welcome-copy">I made something special for you...</p>
+        <button class="pill-button primary-button" id="start-btn">Start Our Journey ✨</button>
+        <p class="micro-copy">psst… there's a little magic waiting 💌</p>
+      </div>
+    </section>
+
+    <section class="page" id="page-2" aria-labelledby="gift-title">
+      <div class="page-content gift-content">
+        <span class="eyebrow">A tiny surprise for you</span>
+        <h2 id="gift-title">Are you surprised?🥰</h2>
+        <p class="page-subtitle">There's a little gift waiting for you! 💝</p>
+        <button class="gift-button" id="gift-button" aria-label="Open your gift">
+          <span class="gift-glow"></span>
+          <span class="gift-box" id="gift-box">
+            <span class="gift-lid"><i></i></span>
+            <span class="gift-body"><i class="ribbon-vertical"></i><i class="ribbon-horizontal"></i></span>
+            <span class="gift-bow"><i></i><b></b><em></em></span>
+          </span>
+          <span class="tap-hint">tap to open ♡</span>
+        </button>
+        <div class="gift-reveal hidden" id="gift-reveal">
+          <div class="reveal-card">
+            <div class="reveal-sparkle">✦　♡　✦</div>
+            <h3>A little piece of us 💗</h3>
+            <img src="assets/original-collage.jpg" alt="The couple avatar collage you uploaded" class="collage-image">
+            <p>My favourite kind of story is the one with us in it. 🥹</p>
+            <div class="guardian-scene">
+              <div class="wing wing-left"></div><div class="wing wing-right"></div>
+              <div class="halo">✧</div>
+              <img src="assets/girl-avatar.jpg" alt="Your girl avatar, as a little guardian angel" class="guardian-girl">
+              <img src="assets/boy-avatar.jpg" alt="Your boyfriend's avatar" class="guardian-boy">
+            </div>
+            <p class="guardian-caption">Your little guardian angel, always cheering you on 🪽</p>
+            <button class="pill-button primary-button" id="gift-next">Next 💞</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="page-3" aria-labelledby="question-title">
+      <div class="page-content question-content">
+        <span class="eyebrow">One very important question…</span>
+        <h2 id="question-title">Do you love me?😍</h2>
+        <div class="avatar-stage" id="avatar-stage">
+          <div class="avatar-person girl-person" id="girl-person">
+            <span class="avatar-label">me ♡</span>
+            <img src="assets/girl-avatar.jpg" alt="Your avatar">
+            <span class="mood-mark" id="girl-mood">♡</span>
+          </div>
+          <div class="between-hearts" id="between-hearts">♡</div>
+          <div class="avatar-person boy-person" id="boy-person">
+            <span class="avatar-label">you ♡</span>
+            <img src="assets/boy-avatar.jpg" alt="Your boyfriend's avatar">
+          </div>
+        </div>
+        <p class="question-hint" id="question-hint">Choose carefully… hehe 🙈</p>
+        <div class="answer-buttons" id="answer-buttons">
+          <button class="pill-button primary-button answer-yes" id="yes-btn">YES 💗</button>
+          <button class="pill-button secondary-button" id="no-btn">NO 🙈</button>
+        </div>
+        <div class="final-reveal hidden" id="final-reveal">
+          <h3>Luv u so much my baby 🥹😘</h3>
+          <div class="main-photo-frame"><img src="assets/couple-main.jpg" alt="The central couple avatar from your uploaded collage"></div>
+          <p class="final-note">You make this little story extra special. ♡</p>
+          <div class="final-hearts">♥　♡　♥　✦　♡</div>
+          <button class="pill-button secondary-button replay-button" id="replay-btn">Replay our little story ↻</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-note">made with a little extra love <span>♡</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
