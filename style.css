@@ -86,3 +86,33 @@ h2{font-size:clamp(2.25rem,7vw,3.6rem);line-height:1.1;text-shadow:0 3px 0 #fff8
 @media(min-width:700px){.app-shell{padding-top:30px}.page{min-height:calc(100svh - 115px)}.welcome-content,.page-content{padding:35px}.gift-content{padding-top:15px}.gift-reveal{max-width:500px}}
 @media(max-width:420px){.app-shell{padding:13px 12px 12px}.page{min-height:calc(100svh - 84px)}.top-note{font-size:.7rem}.teddy-orbit{margin:23px 0 12px;width:205px;height:205px}.teddy-bubble{width:185px;height:185px}.teddy{width:140px}.welcome-copy{font-size:1rem}.pill-button{padding:12px 21px}.avatar-stage{height:205px;padding:0 3px}.avatar-person{width:125px}.avatar-person img{width:116px;height:124px}.avatar-stage.sad .girl-person{transform:translateX(-10px) rotate(-7deg)}.avatar-stage.sad .boy-person{transform:translateX(8px)}.reveal-card{padding:18px 13px}.collage-image{max-height:300px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+
+/* Polished character-style reveal */
+.guardian-hero{width:min(100%,330px);height:230px;margin:16px auto 4px;align-items:flex-end}
+.guardian-hero .wing{width:165px;height:150px;top:24px;border:0;border-radius:85% 12% 78% 18%;background:repeating-linear-gradient(155deg,#fff 0 7px,#e9e0ff 8px 13px,#cbbaff 14px 17px);filter:drop-shadow(0 5px 8px #a88ad977);opacity:.96}
+.guardian-hero .wing-left{left:0;transform:rotate(-17deg);clip-path:polygon(0 0,100% 18%,78% 100%,30% 76%)}
+.guardian-hero .wing-right{right:0;transform:scaleX(-1) rotate(-17deg);clip-path:polygon(0 0,100% 18%,78% 100%,30% 76%)}
+.guardian-hero .guardian-girl,.guardian-hero .guardian-boy{border:0;border-radius:44% 44% 28% 28%;object-fit:cover;box-shadow:none;filter:drop-shadow(0 8px 8px #a66c9855)}
+.guardian-hero .guardian-girl{width:120px;height:150px;left:55px;bottom:0;z-index:2;transform:rotate(-3deg)}
+.guardian-hero .guardian-boy{width:112px;height:137px;right:43px;bottom:0;z-index:3;transform:rotate(2deg)}
+.guardian-hero .halo{top:0;left:91px;font-size:34px}
+.guardian-caption{margin-top:5px!important}
+
+/* Tiny character portraits are presented as soft avatar stickers, not framed cards */
+.avatar-person{width:130px}
+.avatar-person img{width:112px;height:124px;object-fit:cover;border:0;border-radius:48% 48% 35% 35%;box-shadow:none;background:transparent;filter:drop-shadow(0 8px 9px #c57c9c55);transition:filter .3s,transform .4s}
+.avatar-label{margin-bottom:2px}
+.mood-mark{right:5px;top:20px}
+.avatar-stage.sad .girl-person img{filter:grayscale(.12) drop-shadow(0 8px 9px #9ba8c955);transform:translateY(7px) rotate(-8deg)}
+.avatar-stage.sad .girl-person .mood-mark{transform:scale(1.18)}
+.avatar-stage.sad .between-hearts{opacity:.22}
+.final-reveal .main-photo-frame{border-radius:28px}
+@media(max-width:420px){
+ .guardian-hero{height:205px;width:290px}
+ .guardian-hero .wing{width:142px;height:132px}
+ .guardian-hero .guardian-girl{width:104px;height:132px;left:48px}
+ .guardian-hero .guardian-boy{width:98px;height:122px;right:38px}
+ .guardian-hero .halo{left:76px}
+ .avatar-person img{width:100px;height:112px}
+}
